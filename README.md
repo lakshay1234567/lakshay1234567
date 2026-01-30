@@ -6,8 +6,6 @@
 <!-- ===================== LUFFY AURA (ENHANCED) ===================== -->
 <p align="center">
   <img src="https://media.giphy.com/media/IEZy0MXCCxBShZaloq/giphy.gif" width="420" />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=500&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+the+Ultimate+Hacker's+Lair!;Pirate+Code+Activated...;Dream+Reckless.+Code+Relentless." />
 </p>
 
 <h1 align="center">☠️ DSA Grinder | Software Engineer in Progress</h1>
@@ -24,9 +22,6 @@
   <img src="https://img.shields.io/github/stars/lakshay1234567?affiliations=OWNER&color=00F7FF&style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/github/followers/lakshay1234567?color=FF6B6B&style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Active-00F7FF?style=for-the-badge&logo=fire&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mood-Hacking-FF1493?style=for-the-badge&logo=lightning&logoColor=white" />
-  <img src="https://img.shields.io/badge/Commits-Today-FFD700?style=for-the-badge&logo=git&logoColor=black" />
-  <img src="https://img.shields.io/badge/Fireworks-Explode-FF6B6B?style=for-the-badge&logo=fireworks&logoColor=white" />
   <img src="https://img.shields.io/badge/Mindset-Discipline%20%3E%20Motivation-00F7FF?style=for-the-badge" />
 
 </p>
@@ -43,10 +38,9 @@
 
 ---
 
-<!-- ===================== CODING MODE GIF ===================== -->
-<p align="center">
-  <img src="https://media.giphy.com/media/GghGKaZ8JeHJx0apQC/giphy.gif" width="360"/>
-</p>
+## 📌 FEATURED PROJECTS
+- 🌐 **Parallax Website** – Smooth parallax scrolling using pure HTML & CSS  
+- 🖼️ **Image Gallery** – Responsive image gallery built with HTML & CSS  
 
 ---
 
@@ -72,6 +66,13 @@
 
 ---
 
+## 🏆 GITHUB TROPHIES
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=lakshay1234567&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
 ## 🧠 LEETCODE STATS
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/lakshay_cs?theme=dark&font=JetBrains%20Mono&ext=contest" />
@@ -84,21 +85,6 @@
 <p align="center">
   <img src="https://media.giphy.com/media/78XCFBGOlS6keY1Bil/giphy.gif" width="420"/>
 </p>
-
-## 🎯 CURRENT ARC (EPIC QUEST)
-- 📈 DSA mastering (grinding LeetCode – 20+ problems conquered!)
-- ⚙️ Java + OOP (solved many questions)
-- 🧠 OS, DBMS, CN (theory to practice – no mercy)
-- 🟩 Daily commits (streak unbroken – discipline is key!)
-- 🚀 Internship-ready (let's connect and build the future!)
-
----
-
-## 📚 CURRENTLY LEARNING
-- Data Structures & Algorithms (C++)
-- JavaScript Deep Dive
-- Tailwind CSS & Responsive Design
-- Git & Open Source Basics
 
 ---
 
@@ -130,27 +116,7 @@ Join the crew – freedom awaits!
 
 ---
 
-## 🎮 MINI GAME (CLICK TO REVEAL SECRET CODE)
-<details>
-<summary>🕵️‍♂️ Click here for a pirate easter egg!</summary>
-<pre>
-   _______  _______  _______  _______  _______  _______ 
-  (  ____ \$  ____ \$  ____ \$  ____ \$  ____ \$  ____ \
-  | (    \/| (    \/| (    \/| (    \/| (    \/| (    \/
-  | (_____ | (_____ | (_____ | (_____ | (_____ | (_____ 
-  (_____  )_____  )(_____  )(_____  )(_____  )(_____  )
-        ) |     ) |      ) |      ) |      ) |      ) |
-  /\____) |/\____) |/\____) |/\____) |/\____) |/\____) |
-  \_______)\_______)\_______)\_______)\_______)\_______)
-  
-  "Code like a pirate: Dream reckless, train disciplined, conquer the seas!"
-</pre>
-</details>
-
----
-
 ## 🎉 FUN FACTS (RANDOM AWESOMENESS)
-- ☠️ I binge One Piece while debugging—Luffy's my spirit animal, powering my code quests.
 - ⚔️ Solved 20+ DSA problems; my brain is a battlefield, and I'm the undefeated captain.
 - 🌟 Favorite mantra: "Dream reckless. Train disciplined. Code until reality bends."
 - 🎮 Gamer at heart—coding is my ultimate RPG, leveling up daily.
@@ -158,25 +124,9 @@ Join the crew – freedom awaits!
 
 ---
 
-## ☠️ PIRATE OATH (SWEAR IT!)
-<p align="center">
-  <img src="https://media.giphy.com/media/SlTl6ZzuU0QOdSXCvi/giphy.gif" width="380" />
-</p>
-
-<p align="center">
-<b>
-Dream reckless.<br>
-Train disciplined.<br>
-Code until reality bends.<br>
-Join the crew – freedom awaits!
-</b>
-</p>
-
----
-
 ## 🚀 CALL TO ACTION (LET'S CONNECT!)
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/lakshay1234567">
     <img src="https://img.shields.io/badge/Star%20My%20Repos-FFD700?style=for-the-badge&logo=github&logoColor=black" />
   </a>
   <a href="mailto:lakshayrana592@gmail.com">
